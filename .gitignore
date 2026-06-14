@@ -1,0 +1,9 @@
+node_modules/
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.env
+*.serviceAccount.json
+.firebase/
+firebase-debug.log
