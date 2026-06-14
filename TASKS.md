@@ -93,7 +93,7 @@
 - **Output:** `assets/strings/spinta.json`
 - **Dipendenze:** SETUP-01
 
-### ASYNC-01 · Jules: scaffolding test Functions
+### ASYNC-01 — [✅ FATTO · 14 Jun 2026 · scaffolding created]
 - **Agente:** Agente Asincrono (Jules)
 - **Task:** Genera test di integrazione per tutte le Cloud Functions in `functions/src/`. NON toccare `functions/src/spinta/` e `functions/src/economia/` nel codice; solo i test
 - **Output:** PR su GitHub con `functions/tests/integration/`
